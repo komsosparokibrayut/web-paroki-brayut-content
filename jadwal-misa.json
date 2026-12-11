@@ -10,7 +10,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "gereja-kayunan",
@@ -34,7 +34,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "gereja-karanglo",
@@ -105,7 +105,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "gereja-karangkepuh",
@@ -128,7 +128,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "gereja-dukuh",
@@ -151,7 +151,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "gereja-ngelo",
@@ -174,7 +174,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     }
   ],
   "specialMasses": [
@@ -187,7 +187,7 @@
       "created_by": "sekpar brayut",
       "created_at": "2026-08-02T07:40:03.993Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "bbce4359-61c1-49fc-b5c6-74403f5a287a",
@@ -199,7 +199,7 @@
       "created_by": "Paroki Brayut",
       "created_at": "2026-12-11T07:46:24.770Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "d9c7b9be-bfc9-45f3-955e-6741ef9772c5",
@@ -211,7 +211,7 @@
       "created_by": "Paroki Brayut",
       "created_at": "2026-12-11T07:46:24.770Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "dc99cfe0-4593-4049-98cd-f4c3d30b8834",
@@ -223,7 +223,7 @@
       "created_by": "Paroki Brayut",
       "created_at": "2026-12-11T07:46:24.770Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     },
     {
       "id": "6a421da2-6d86-4fba-8ae4-8f890873bdc3",
@@ -233,9 +233,9 @@
       "description": "Misa perayaan HUT Paroki Brayut yang ke 8 sekaligus tutup tahun 2026 yang dipimpin oleh Vikep Yogyakarta Barat, Romo Yohanes Sunaryadi, Pr bersama dengan Romo Benediktus Hanjar Krisnawan, Pr dan Romo Paulus Susanto, Pr",
       "date": "2026-12-31",
       "created_by": "Paroki Brayut",
-      "created_at": "2026-12-11T07:46:24.770Z",
+      "created_at": "2026-12-11T07:51:18.719Z",
       "modified_by": "Paroki Brayut",
-      "modified_at": "2026-12-11T07:46:24.770Z"
+      "modified_at": "2026-12-11T07:51:18.719Z"
     }
   ]
 }
