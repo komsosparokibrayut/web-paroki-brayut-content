@@ -1,0 +1,64 @@
+{
+  "frontmatter": {
+    "title": "Rapat Pleno Akhir Tahun Paroki Brayut",
+    "slug": "rapat-pleno",
+    "description": "Pertemuan pleno tahunan DPP, Kawil,  Kaling, Tokoh Umat, OMK, Kelompok Kategorial",
+    "publishedAt": "2026-12-11T10:49:47.478Z",
+    "author": "Paroki Brayut",
+    "categories": [
+      "Warta Paroki"
+    ],
+    "banner": "/api/gdrive-image/19mETndZ_evPMxIlzUmMD90KH7kcJ7c86",
+    "published": true
+  },
+  "content": {
+    "type": "doc",
+    "content": [
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Pada hari Selasa, 8 Desember 2026, Paroki St. Yohanes Paulus II Brayut mengadakan pertemuan pleno yang diikuti oleh Dewan Pastoral Paroki Harian, Koordinator Tim Pelayanan, Ketua Lingkungan, Ketua Wilayah, Pengurus PGPM, Tokoh Umat, OMK dan kelompok kategorial. Dalam kegiatan tersebut dilaksanakan pleno programasi 2027 dan juga laporan-laporan kegiatan hari pangan sedunia dan pesta nama."
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        },
+        "content": [
+          {
+            "type": "text",
+            "marks": [
+              {
+                "type": "textStyle",
+                "attrs": {
+                  "color": null,
+                  "fontSize": "14"
+                }
+              }
+            ],
+            "text": "Foto : ILD. Tjatur Nugraha"
+          }
+        ]
+      },
+      {
+        "type": "paragraph",
+        "attrs": {
+          "textAlign": null
+        }
+      }
+    ]
+  }
+}
